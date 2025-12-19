@@ -2,6 +2,7 @@
 
 import { personalizeCharacterDialogue } from '@/ai/flows/personalized-character-dialogue';
 import type { PersonalizedCharacterDialogueInput } from '@/ai/flows/personalized-character-dialogue';
+import { z } from 'zod';
 
 export async function generateDialogueAction(
   input: PersonalizedCharacterDialogueInput
@@ -16,4 +17,33 @@ export async function generateDialogueAction(
       error: 'Failed to generate dialogue.',
     };
   }
+}
+
+
+const contactFormSchema = z.object({
+  name: z.string(),
+  email: z.string().email(),
+  message: z.string(),
+});
+
+export async function handleContactForm(values: unknown) {
+  const parsed = contactFormSchema.safeParse(values);
+
+  if (!parsed.success) {
+    return { success: false, error: 'Invalid form data.' };
+  }
+
+  const { name, email, message } = parsed.data;
+
+  // Here you would typically send an email, save to a database, etc.
+  // For this example, we'll just log it to the console.
+  console.log('New contact form submission:');
+  console.log('Name:', name);
+  console.log('Email:', email);
+  console.log('Message:', message);
+
+  // Simulate a delay
+  await new Promise(resolve => setTimeout(resolve, 1000));
+
+  return { success: true };
 }
