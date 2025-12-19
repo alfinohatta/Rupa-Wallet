@@ -9,19 +9,19 @@ const testimonials = [
     name: "Ibu Siti Aisyah",
     title: "Owner, Kopi Kenangan Manis",
     avatarId: "testimonial-1",
-    quote: "Switching to Rupa Business was the best decision for my coffee shop. Payments are instant, and the daily sales reports help me manage my inventory. My customers love the convenience!"
+    quote: "Switching to Rupa Business was a revolutionary step for my coffee shop. The QRIS payments are flawless and instant, which is critical during our morning rush. More importantly, the daily sales analytics are incredibly insightful, allowing me to optimize my inventory and reduce waste. My customers appreciate the speed, and I love the efficiency."
   },
   {
     name: "Budi Santoso",
     title: "Freelance UI/UX Designer",
     avatarId: "testimonial-2",
-    quote: "Rupa Wallet has simplified my client billing. I send a payment link, and I get paid instantly. The low transaction fees mean I keep more of what I earn. It's a game-changer for freelancers."
+    quote: "Rupa Wallet has fundamentally changed how I manage my freelance finances. Sending a professional payment link and getting paid instantly, without the high fees of other platforms, means I have better cash flow. It's a game-changer for solo entrepreneurs who need reliability and low overhead."
   },
   {
     name: "Dewi Lestari",
-    title: "University Student",
+    title: "University Student & Part-time Barista",
     avatarId: "testimonial-3",
-    quote: "I use Rupa Wallet for everything—from 'patungan' for lunch with friends to paying for my transport and buying data packages. It's so simple and secure, I don't even carry a physical wallet anymore."
+    quote: "As a student juggling classes and a part-time job, Rupa Wallet is my financial command center. I use it for everything from splitting lunch bills ('patungan') with friends, to paying for my transport and buying data packages. The security gives me peace of mind, and its simplicity means I rarely carry a physical wallet anymore."
   }
 ];
 

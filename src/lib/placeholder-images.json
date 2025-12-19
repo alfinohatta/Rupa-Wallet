@@ -3,13 +3,13 @@
     {
       "id": "service-1",
       "description": "Image for smart payment gateway",
-      "imageUrl": "https://images.unsplash.com/photo-1599050751795-6cdaafbc2319?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYXltZW50JTIwZ2F0ZXdheXxlbnwwfHx8fDE3NjYxMDMyNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1683313041281-c2fa5f195608?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwYXltZW50JTIwZ2F0ZXdheXxlbnwwfHx8fDE3NjYxMDMyNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "payment gateway"
     },
     {
       "id": "service-2",
       "description": "Image for unified POS system",
-      "imageUrl": "https://images.unsplash.com/photo-1556740714-a8395b3bf30f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwb2ludCUyMG9mJTIwc2FsZXxlbnwwfHx8fDE3NjYxMzI0ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1556742393-d75f468bfcb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwb2ludCUyMG9mJTIwc2FsZXxlbnwwfHx8fDE3NjYxMzI0ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "point of sale"
     },
     {
@@ -19,57 +19,39 @@
       "imageHint": "instant transfer"
     },
     {
-      "id": "service-4",
-      "description": "Image for QR code payments service",
-      "imageUrl": "https://images.unsplash.com/photo-1571867424488-4565932edb41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxRUiUyMGNvZGV8ZW58MHx8fHwxNzY2MTI5MTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "QR code"
-    },
-    {
-      "id": "service-5",
-      "description": "Image for bill payments service",
-      "imageUrl": "https://images.unsplash.com/photo-1733897898092-de56f2aad91f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiaWxsJTIwcGF5bWVudHxlbnwwfHx8fDE3NjYxMzE5NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "bill payment"
-    },
-    {
-      "id": "service-6",
-      "description": "Image for global remittance service",
-      "imageUrl": "https://images.unsplash.com/photo-1669950200207-2b1b78ce5fe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxnbG9iYWwlMjByZW1pdHRhbmNlfGVufDB8fHx8MTc2NjEzMTk1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "global remittance"
-    },
-    {
       "id": "testimonial-1",
-      "description": "Avatar for a satisfied customer",
-      "imageUrl": "https://images.unsplash.com/photo-1531123414780-f74242c2b052?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY2MDg4MjU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "person portrait"
+      "description": "Avatar for a satisfied coffee shop owner",
+      "imageUrl": "https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NjA3MDMzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
     },
     {
       "id": "testimonial-2",
-      "description": "Avatar for a happy user",
-      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwc21pbGluZ3xlbnwwfHx8fDE3NjYwNjA1OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "person smiling"
+      "description": "Avatar for a happy freelance designer",
+      "imageUrl": "https://images.unsplash.com/photo-1562124638-724e13052daf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc2NjA4ODk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man smiling"
     },
     {
       "id": "testimonial-3",
-      "description": "Avatar for a tech blogger",
-      "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdHxlbnwwfHx8fDE3NjYwNDQ3NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "professional headshot"
+      "description": "Avatar for a university student",
+      "imageUrl": "https://images.unsplash.com/photo-1692167759863-a2d447a834ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBoZWFkc2hvdHxlbnwwfHx8fDE3NjYwNzM0NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person headshot"
     },
     {
       "id": "partner-1",
       "description": "Logo of a partner company",
-      "imageUrl": "https://images.unsplash.com/photo-1496200186974-4293800e2c20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NjYwNzQzMDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1619551734325-81aaf323686c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NjYwNzQzMDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "company logo"
     },
     {
       "id": "partner-2",
       "description": "Logo of another partner company",
-      "imageUrl": "https://images.unsplash.com/photo-1662057168154-89300791ad6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0ZWNoJTIwbG9nb3xlbnwwfHx8fDE3NjYxMzE5NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1760037028517-e5cc6e3ebd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0ZWNoJTIwbG9nb3xlbnwwfHx8fDE3NjYxMzE5NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "tech logo"
     },
     {
       "id": "partner-3",
       "description": "Logo of a startup partner",
-      "imageUrl": "https://images.unsplash.com/photo-1621460244115-aae28aad2b45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YnJhbmQlMjBsb2dvfGVufDB8fHx8MTc2NjAzNjMyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1660602880433-dd978d9ec9f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxicmFuZCUyMGxvZ298ZW58MHx8fHwxNzY2MDM2MzI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "brand logo"
     },
     {
@@ -81,32 +63,26 @@
     {
       "id": "partner-5",
       "description": "Logo of a retail partner",
-      "imageUrl": "https://images.unsplash.com/photo-1759683935063-10fa40f93dd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZXRhaWwlMjBicmFuZHxlbnwwfHx8fDE3NjYxMzE5NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1762275196998-ff6b99fa06b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyZXRhaWwlMjBicmFuZHxlbnwwfHx8fDE3NjYxMzE5NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "retail brand"
     },
     {
       "id": "event-1",
       "description": "Image for a tech conference",
-      "imageUrl": "https://images.unsplash.com/photo-1600320844678-43cebba1cdfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0ZWNoJTIwY29uZmVyZW5jZXxlbnwwfHx8fDE3NjYwNTA5ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1582192493926-93f4847e1323?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWNoJTIwY29uZmVyZW5jZXxlbnwwfHx8fDE3NjYwNTA5ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "tech conference"
     },
     {
       "id": "event-2",
       "description": "Image for a product launch event",
-      "imageUrl": "https://images.unsplash.com/photo-1631237535233-af19ef69f54d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZHVjdCUyMGxhdW5jaHxlbnwwfHx8fDE3NjYxMzE5NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1760038548859-f834279f948d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9kdWN0JTIwbGF1bmNofGVufDB8fHx8MTc2NjEzMTk1NXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "product launch"
     },
     {
       "id": "about-us",
       "description": "Image representing the Rupa Wallet team and vision",
-      "imageUrl": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3NjYwOTk0MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3NjYwOTk0MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "team collaboration"
-    },
-    {
-      "id": "hero-background",
-      "description": "Abstract background for the hero section",
-      "imageUrl": "https://images.unsplash.com/photo-1621947081720-86970823b77a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhYnN0cmFjdCUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzY2MDczODM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "abstract background"
     }
   ]
 }
