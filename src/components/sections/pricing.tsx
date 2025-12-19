@@ -46,7 +46,7 @@ const pricingTiers = [
 
 export function Pricing() {
   return (
-    <section id="pricing" className="w-full py-12 md:py-24 lg:py-32">
+    <section id="pricing" className="w-full py-12 md:py-24 lg:py-32 section-bg">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm font-bold uppercase tracking-wider text-primary">Transparent Pricing</div>

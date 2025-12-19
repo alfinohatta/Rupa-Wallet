@@ -6,11 +6,9 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative w-full py-24 lg:py-32 xl:py-40 overflow-hidden"
+      className="relative w-full py-24 lg:py-32 xl:py-40 overflow-hidden section-bg"
     >
-      <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-background to-background -skew-y-6"></div>
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(250,204,21,0.15),rgba(255,255,255,0))] animate-pulse"></div>
-       <div className="container px-4 md:px-6 relative">
+      <div className="container px-4 md:px-6 relative z-10">
         <div className="grid gap-6 lg:grid-cols-1 lg:gap-12 xl:gap-16">
           <div className="flex flex-col justify-center space-y-4 text-center">
             <div className="space-y-4">

@@ -24,7 +24,7 @@ const events = [
 
 export function Events() {
   return (
-    <section id="events" className="w-full py-12 md:py-24 lg:py-32 bg-card perspective-1000">
+    <section id="events" className="w-full py-12 md:py-24 lg:py-32 section-bg section-bg-alt">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm font-bold uppercase tracking-wider text-primary">Community & Events</div>
@@ -33,7 +33,7 @@ export function Events() {
             We actively participate in and host events that push the boundaries of fintech. Join us to network with industry leaders, gain valuable insights, and be part of the conversation shaping Indonesia's digital future.
           </p>
         </div>
-        <div className="mx-auto grid max-w-5xl gap-8 mt-12 sm:grid-cols-1 md:grid-cols-2">
+        <div className="mx-auto grid max-w-5xl gap-8 mt-12 sm:grid-cols-1 md:grid-cols-2 perspective-1000">
           {events.map(event => {
             const eventImage = PlaceHolderImages.find(img => img.id === event.id);
             return (

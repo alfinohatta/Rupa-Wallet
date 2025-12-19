@@ -6,7 +6,7 @@ const partners = PlaceHolderImages.filter(img => partnerIds.includes(img.id));
 
 export function Partners() {
   return (
-    <section id="partners" className="w-full py-12 md:py-24 lg:py-32">
+    <section id="partners" className="w-full py-12 md:py-24 lg:py-32 section-bg">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <h2 className="text-2xl font-bold tracking-tighter sm:text-3xl text-muted-foreground/80">

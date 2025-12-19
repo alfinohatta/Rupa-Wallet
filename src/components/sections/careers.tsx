@@ -4,7 +4,7 @@ import Link from 'next/link';
 
 export function Careers() {
   return (
-    <section id="careers" className="w-full py-12 md:py-24 lg:py-32 bg-card">
+    <section id="careers" className="w-full py-12 md:py-24 lg:py-32 section-bg section-bg-alt">
       <div className="container text-center">
         <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent">Build the Future With Us</h2>
         <p className="mx-auto max-w-[600px] text-muted-foreground md:text-xl mt-4">

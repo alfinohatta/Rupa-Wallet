@@ -36,7 +36,7 @@ const services = [
 
 export function Services() {
   return (
-    <section id="services" className="w-full py-12 md:py-24 lg:py-32 perspective-2000">
+    <section id="services" className="w-full py-12 md:py-24 lg:py-32 section-bg">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm font-bold uppercase tracking-wider text-primary">Our Features</div>
@@ -45,7 +45,7 @@ export function Services() {
             Rupa Wallet is more than just a payment app. It's a comprehensive suite of financial tools crafted to simplify your life and empower your every transaction.
           </p>
         </div>
-        <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-2 md:grid-cols-3 lg:gap-12 mt-12">
+        <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-2 md:grid-cols-3 lg:gap-12 mt-12 perspective-2000">
           {services.map((service, index) => (
             <Card key={index} className="group transform transition-transform duration-500 ease-in-out hover:scale-110 hover:[transform:rotateY(20deg)_translateZ(20px)] hover:shadow-2xl hover:shadow-primary/30 border-2 border-transparent hover:border-primary/50">
               <CardHeader className="gap-4 p-6">

@@ -97,4 +97,32 @@ body {
   .perspective-2000 {
     perspective: 2000px;
   }
+
+  .section-bg {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .section-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+      radial-gradient(ellipse at 70% 30%, hsla(var(--primary), 0.15), transparent 50%),
+      radial-gradient(ellipse at 30% 70%, hsla(var(--accent), 0.15), transparent 50%);
+    opacity: 0.5;
+    z-index: 0;
+    transition: opacity 0.5s ease-in-out;
+  }
+
+  .section-bg:hover::before {
+    opacity: 0.8;
+  }
+
+  .section-bg-alt {
+    background-color: hsl(var(--card));
+  }
 }

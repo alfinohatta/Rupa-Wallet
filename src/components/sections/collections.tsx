@@ -13,7 +13,7 @@ const collectionItems = [
 
 export function Collections() {
   return (
-    <section id="collections" className="w-full py-12 md:py-24 lg:py-32 perspective-1000">
+    <section id="collections" className="w-full py-12 md:py-24 lg:py-32 section-bg section-bg-alt">
       <div className="container px-4 md:px-6">
         <div className="grid items-center gap-12 lg:grid-cols-2">
             <div className="space-y-4">
@@ -31,7 +31,7 @@ export function Collections() {
                     </Link>
                 </Button>
             </div>
-            <div className="grid gap-6">
+            <div className="grid gap-6 perspective-1000">
                 {collectionItems.map((item) => {
                     const itemImage = PlaceHolderImages.find(img => img.id === item.id);
                     return (
