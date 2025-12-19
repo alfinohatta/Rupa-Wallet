@@ -17,7 +17,7 @@ export function Hero() {
                 The New Standard for Digital Finance.
               </h1>
               <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl">
-                Rupa Wallet delivers unparalleled speed, ironclad security, and elegant simplicity, empowering your financial life in Indonesia.
+                Rupa Wallet delivers unparalleled speed, ironclad security, and elegant simplicity, empowering your financial life across Indonesia.
               </p>
             </div>
             <div className="w-full max-w-sm mx-auto space-y-2">
