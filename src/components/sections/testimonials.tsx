@@ -30,7 +30,7 @@ export function Testimonials() {
     <section id="testimonials" className="w-full py-12 md:py-24 lg:py-32 bg-card">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Voices of Our Community</div>
+          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm font-bold uppercase tracking-wider text-primary">Voices of Our Community</div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Why Indonesia Loves Rupa Wallet</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
             From small business owners to students, our users are at the heart of everything we do. Here's what they have to say about their experience with Rupa Wallet.
@@ -39,26 +39,26 @@ export function Testimonials() {
         <div className="mt-12">
           <Carousel
             opts={{ align: "start", loop: true }}
-            className="w-full max-w-4xl mx-auto"
+            className="w-full max-w-5xl mx-auto"
           >
             <CarouselContent>
               {testimonials.map((testimonial, index) => {
                 const avatarImage = PlaceHolderImages.find(img => img.id === testimonial.avatarId);
                 return (
                   <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
-                    <div className="p-1 h-full">
-                      <Card className="h-full flex flex-col bg-background/50 shadow-lg transform transition-transform hover:scale-105 duration-300">
+                    <div className="p-4 h-full">
+                      <Card className="h-full flex flex-col bg-background/50 shadow-lg transition-all duration-500 ease-in-out transform hover:scale-105 hover:shadow-2xl hover:shadow-accent/20">
                         <CardContent className="flex-1 p-6 flex flex-col justify-between">
-                          <blockquote className="text-lg font-semibold leading-snug">
+                          <blockquote className="text-xl font-semibold leading-snug text-foreground">
                             “{testimonial.quote}”
                           </blockquote>
                           <div className="mt-6 flex items-center gap-4">
-                            <Avatar className="ring-2 ring-primary">
+                            <Avatar className="h-16 w-16 ring-4 ring-primary/50 ring-offset-4 ring-offset-background">
                               {avatarImage && <AvatarImage src={avatarImage.imageUrl} alt={testimonial.name} data-ai-hint={avatarImage.imageHint} />}
                               <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
                             </Avatar>
                             <div>
-                              <p className="font-semibold">{testimonial.name}</p>
+                              <p className="font-bold text-lg">{testimonial.name}</p>
                               <p className="text-sm text-muted-foreground">{testimonial.title}</p>
                             </div>
                           </div>
@@ -69,8 +69,8 @@ export function Testimonials() {
                 );
               })}
             </CarouselContent>
-            <CarouselPrevious />
-            <CarouselNext />
+            <CarouselPrevious className="transform-gpu hover:scale-110 active:scale-95 transition-transform"/>
+            <CarouselNext className="transform-gpu hover:scale-110 active:scale-95 transition-transform" />
           </Carousel>
         </div>
       </div>

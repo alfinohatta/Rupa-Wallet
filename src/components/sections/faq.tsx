@@ -28,7 +28,7 @@ export function Faq() {
     <section id="faq" className="w-full py-12 md:py-24 lg:py-32">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Common Questions</div>
+          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm font-bold uppercase tracking-wider text-primary">Common Questions</div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Your Questions, Answered</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
             We've compiled answers to the most common questions about our platform. If you don't find your answer here, please don't hesitate to reach out to our support team.
@@ -37,9 +37,11 @@ export function Faq() {
         <div className="mx-auto max-w-3xl mt-12">
           <Accordion type="single" collapsible className="w-full">
             {faqs.map((faq, index) => (
-              <AccordionItem key={index} value={`item-${index}`}>
-                <AccordionTrigger className="text-lg text-left hover:no-underline">{faq.question}</AccordionTrigger>
-                <AccordionContent className="text-base text-muted-foreground">
+              <AccordionItem key={index} value={`item-${index}`} className="border-b-2 border-border/50">
+                <AccordionTrigger className="text-xl font-semibold text-left hover:no-underline hover:text-primary transition-colors py-6">
+                  {faq.question}
+                </AccordionTrigger>
+                <AccordionContent className="text-lg text-muted-foreground pb-6">
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>

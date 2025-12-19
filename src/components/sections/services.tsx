@@ -36,10 +36,10 @@ const services = [
 
 export function Services() {
   return (
-    <section id="services" className="w-full py-12 md:py-24 lg:py-32 perspective-1000">
+    <section id="services" className="w-full py-12 md:py-24 lg:py-32 perspective-2000">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Our Features</div>
+          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm font-bold uppercase tracking-wider text-primary">Our Features</div>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Your Financial Life, Simplified</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
             Rupa Wallet is more than just a payment app. It's a comprehensive suite of financial tools crafted to simplify your life and empower your every transaction.
@@ -47,13 +47,13 @@ export function Services() {
         </div>
         <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-2 md:grid-cols-3 lg:gap-12 mt-12">
           {services.map((service, index) => (
-            <Card key={index} className="group transform transition-transform duration-500 ease-in-out hover:scale-105 hover:[transform:rotateY(15deg)] hover:shadow-2xl">
-              <CardHeader className="gap-4">
-                <div className="bg-primary/10 p-3 rounded-full self-start">
-                   <service.icon className="h-6 w-6 text-primary transition-transform duration-500 group-hover:scale-125" />
+            <Card key={index} className="group transform transition-transform duration-500 ease-in-out hover:scale-110 hover:[transform:rotateY(20deg)_translateZ(20px)] hover:shadow-2xl hover:shadow-primary/30 border-2 border-transparent hover:border-primary/50">
+              <CardHeader className="gap-4 p-6">
+                <div className="bg-primary/10 p-4 rounded-full self-start transition-all duration-300 group-hover:bg-primary group-hover:scale-110">
+                   <service.icon className="h-8 w-8 text-primary transition-all duration-300 group-hover:text-primary-foreground" />
                 </div>
-                <CardTitle>{service.title}</CardTitle>
-                <CardDescription>{service.description}</CardDescription>
+                <CardTitle className="text-xl font-bold">{service.title}</CardTitle>
+                <CardDescription className="text-muted-foreground">{service.description}</CardDescription>
               </CardHeader>
             </Card>
           ))}

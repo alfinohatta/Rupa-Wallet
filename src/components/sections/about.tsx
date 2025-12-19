@@ -10,7 +10,7 @@ export function About() {
       <div className="container px-4 md:px-6">
         <div className="grid items-center gap-12 lg:grid-cols-2">
           <div className="space-y-4">
-            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Our Vision</div>
+            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm font-bold uppercase tracking-wider text-primary">Our Vision</div>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">
               Forging a New Era of Digital Finance in Indonesia
             </h2>
@@ -23,7 +23,7 @@ export function About() {
           </div>
           <div className="flex justify-center group">
             {aboutImage && (
-              <Card className="overflow-hidden shadow-2xl transform transition-transform duration-500 group-hover:scale-105 group-hover:[transform:rotateY(10deg)]">
+              <Card className="overflow-hidden shadow-2xl transition-all duration-700 ease-in-out group-hover:scale-105 group-hover:[transform:rotateY(15deg)_rotateX(5deg)] group-hover:shadow-primary/30">
                 <Image
                   src={aboutImage.imageUrl}
                   alt={aboutImage.description}

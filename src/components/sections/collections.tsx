@@ -17,14 +17,14 @@ export function Collections() {
       <div className="container px-4 md:px-6">
         <div className="grid items-center gap-12 lg:grid-cols-2">
             <div className="space-y-4">
-                <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Rupa for Business</div>
+                <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm font-bold uppercase tracking-wider text-primary">Rupa for Business</div>
                 <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">
                   The Complete Commerce Toolkit
                 </h2>
                 <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
                   Go beyond simple payments. Rupa Wallet provides an integrated suite of business tools designed to streamline operations, boost sales, and enhance customer experiences. From online storefronts to physical counters, we have you covered.
                 </p>
-                <Button asChild className="group transform transition-transform hover:scale-105">
+                <Button asChild className="group transform transition-transform hover:scale-105 hover:shadow-2xl hover:shadow-primary/50">
                     <Link href="#pricing">
                         Discover Business Tiers
                         <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
@@ -35,7 +35,7 @@ export function Collections() {
                 {collectionItems.map((item) => {
                     const itemImage = PlaceHolderImages.find(img => img.id === item.id);
                     return (
-                        <Card key={item.id} className="hover:shadow-lg transition-all duration-300 transform hover:scale-105 hover:z-10">
+                        <Card key={item.id} className="group hover:shadow-2xl hover:shadow-primary/20 transition-all duration-500 transform hover:scale-105 hover:z-10 hover:[transform:rotateY(-10deg)]">
                             <CardContent className="flex items-center gap-4 p-4">
                             {itemImage && (
                                 <Image
@@ -43,15 +43,15 @@ export function Collections() {
                                 alt={item.title}
                                 width={80}
                                 height={80}
-                                className="rounded-md object-cover"
+                                className="rounded-md object-cover transition-transform duration-500 group-hover:scale-110"
                                 data-ai-hint={itemImage.imageHint}
                                 />
                             )}
                             <div className="flex-1">
-                                <h3 className="font-semibold">{item.title}</h3>
+                                <h3 className="font-semibold text-lg">{item.title}</h3>
                                 <p className="text-sm text-muted-foreground">{item.description}</p>
                             </div>
-                            <ArrowRight className="h-5 w-5 text-muted-foreground transition-transform group-hover:translate-x-1" />
+                            <ArrowRight className="h-5 w-5 text-muted-foreground transition-transform duration-300 group-hover:translate-x-2 group-hover:text-primary" />
                             </CardContent>
                         </Card>
                     );
