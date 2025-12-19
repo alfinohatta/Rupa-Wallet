@@ -6,7 +6,7 @@ export function About() {
   const aboutImage = PlaceHolderImages.find(img => img.id === 'about-us');
 
   return (
-    <section id="about" className="w-full py-12 md:py-24 lg:py-32 bg-card">
+    <section id="about" className="w-full py-12 md:py-24 lg:py-32 bg-card perspective-1000">
       <div className="container px-4 md:px-6">
         <div className="grid items-center gap-12 lg:grid-cols-2">
           <div className="space-y-4">
@@ -21,9 +21,9 @@ export function About() {
               Our journey is one of relentless innovation and deep commitment to financial inclusion. We are not just creating a payment app; we are building a digital financial ecosystem that empowers warungs, supports entrepreneurs, and connects communities, one transaction at a time.
             </p>
           </div>
-          <div className="flex justify-center">
+          <div className="flex justify-center group">
             {aboutImage && (
-              <Card className="overflow-hidden shadow-2xl">
+              <Card className="overflow-hidden shadow-2xl transform transition-transform duration-500 group-hover:scale-105 group-hover:[transform:rotateY(10deg)]">
                 <Image
                   src={aboutImage.imageUrl}
                   alt={aboutImage.description}

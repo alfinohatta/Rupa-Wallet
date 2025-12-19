@@ -57,7 +57,7 @@ export function Pricing() {
         </div>
         <div className="mx-auto grid max-w-md gap-8 mt-12 lg:max-w-5xl lg:grid-cols-3">
           {pricingTiers.map((tier) => (
-            <Card key={tier.name} className={`flex flex-col ${tier.isFeatured ? 'border-primary shadow-2xl' : ''}`}>
+            <Card key={tier.name} className={`flex flex-col transform transition-transform duration-300 hover:scale-105 ${tier.isFeatured ? 'border-primary shadow-2xl scale-105' : 'hover:shadow-xl'}`}>
               <CardHeader className={tier.isFeatured ? 'bg-primary/10' : ''}>
                 <CardTitle>{tier.name}</CardTitle>
                 <CardDescription>{tier.description}</CardDescription>

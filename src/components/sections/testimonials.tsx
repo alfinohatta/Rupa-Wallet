@@ -46,14 +46,14 @@ export function Testimonials() {
                 const avatarImage = PlaceHolderImages.find(img => img.id === testimonial.avatarId);
                 return (
                   <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
-                    <div className="p-1">
-                      <Card className="h-full flex flex-col">
+                    <div className="p-1 h-full">
+                      <Card className="h-full flex flex-col bg-background/50 shadow-lg transform transition-transform hover:scale-105 duration-300">
                         <CardContent className="flex-1 p-6 flex flex-col justify-between">
                           <blockquote className="text-lg font-semibold leading-snug">
                             “{testimonial.quote}”
                           </blockquote>
                           <div className="mt-6 flex items-center gap-4">
-                            <Avatar>
+                            <Avatar className="ring-2 ring-primary">
                               {avatarImage && <AvatarImage src={avatarImage.imageUrl} alt={testimonial.name} data-ai-hint={avatarImage.imageHint} />}
                               <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
                             </Avatar>

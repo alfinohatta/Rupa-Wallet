@@ -13,7 +13,7 @@ const collectionItems = [
 
 export function Collections() {
   return (
-    <section id="collections" className="w-full py-12 md:py-24 lg:py-32">
+    <section id="collections" className="w-full py-12 md:py-24 lg:py-32 perspective-1000">
       <div className="container px-4 md:px-6">
         <div className="grid items-center gap-12 lg:grid-cols-2">
             <div className="space-y-4">
@@ -24,7 +24,7 @@ export function Collections() {
                 <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
                   Go beyond simple payments. Rupa Wallet provides an integrated suite of business tools designed to streamline operations, boost sales, and enhance customer experiences. From online storefronts to physical counters, we have you covered.
                 </p>
-                <Button asChild className="group">
+                <Button asChild className="group transform transition-transform hover:scale-105">
                     <Link href="#pricing">
                         Discover Business Tiers
                         <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
@@ -35,7 +35,7 @@ export function Collections() {
                 {collectionItems.map((item) => {
                     const itemImage = PlaceHolderImages.find(img => img.id === item.id);
                     return (
-                        <Card key={item.id} className="hover:shadow-lg transition-shadow">
+                        <Card key={item.id} className="hover:shadow-lg transition-all duration-300 transform hover:scale-105 hover:z-10">
                             <CardContent className="flex items-center gap-4 p-4">
                             {itemImage && (
                                 <Image
@@ -51,7 +51,7 @@ export function Collections() {
                                 <h3 className="font-semibold">{item.title}</h3>
                                 <p className="text-sm text-muted-foreground">{item.description}</p>
                             </div>
-                            <ArrowRight className="h-5 w-5 text-muted-foreground" />
+                            <ArrowRight className="h-5 w-5 text-muted-foreground transition-transform group-hover:translate-x-1" />
                             </CardContent>
                         </Card>
                     );

@@ -24,7 +24,7 @@ const events = [
 
 export function Events() {
   return (
-    <section id="events" className="w-full py-12 md:py-24 lg:py-32 bg-card">
+    <section id="events" className="w-full py-12 md:py-24 lg:py-32 bg-card perspective-1000">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Community & Events</div>
@@ -37,7 +37,7 @@ export function Events() {
           {events.map(event => {
             const eventImage = PlaceHolderImages.find(img => img.id === event.id);
             return (
-              <Card key={event.id} className="overflow-hidden">
+              <Card key={event.id} className="overflow-hidden group transform transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
                 {eventImage && (
                   <Image
                     src={eventImage.imageUrl}
