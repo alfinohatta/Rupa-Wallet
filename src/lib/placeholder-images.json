@@ -1,24 +1,6 @@
 {
   "placeholderImages": [
     {
-      "id": "character-1",
-      "description": "Friendly humanoid robot assistant named Bima",
-      "imageUrl": "https://images.unsplash.com/photo-1593376893114-1aed528d80cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aHVtYW5vaWQlMjByb2JvdHxlbnwwfHx8fDE3NjYwNzk0NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "humanoid robot"
-    },
-    {
-      "id": "character-2",
-      "description": "Sleek, futuristic cyborg character named Cyra",
-      "imageUrl": "https://images.unsplash.com/photo-1706705561547-09e77be74b52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmdXR1cmlzdGljJTIwY3lib3JnfGVufDB8fHx8MTc2NjEzMTk1NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "futuristic cyborg"
-    },
-    {
-      "id": "character-3",
-      "description": "Holographic AI guide named Astra",
-      "imageUrl": "https://images.unsplash.com/photo-1573825935445-51a986841e6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxob2xvZ3JhcGhpYyUyMGd1aWRlfGVufDB8fHx8MTc2NjEzMTk1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "holographic guide"
-    },
-    {
       "id": "service-1",
       "description": "Image for seamless digital payments service",
       "imageUrl": "https://images.unsplash.com/photo-1599050751795-6cdaafbc2319?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkaWdpdGFsJTIwcGF5bWVudHxlbnwwfHx8fDE3NjYxMzE5NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
