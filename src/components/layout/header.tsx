@@ -13,7 +13,7 @@ const navLinks = [
   { name: "Home", href: "#home" },
   { name: "About", href: "#about" },
   { name: "Services", href: "#services" },
-  { name: "Collections", href: "#collections" },
+  { name: "Business", href: "#collections" },
   { name: "Pricing", href: "#pricing" },
   { name: "Testimonials", href: "#testimonials" },
   { name: "Partners", href: "#partners" },
@@ -50,10 +50,10 @@ export function Header() {
         </div>
         <div className="flex flex-1 items-center justify-end space-x-2">
           <Button asChild variant="ghost" className="hidden md:inline-flex">
-            <Link href="#contact">Contact Us</Link>
+            <Link href="#">Sign In</Link>
           </Button>
           <Button asChild className="hidden md:inline-flex">
-            <Link href="#">Get Started</Link>
+            <Link href="#contact">Get Started</Link>
           </Button>
         </div>
         <Sheet open={open} onOpenChange={setOpen}>

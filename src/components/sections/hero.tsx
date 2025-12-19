@@ -14,17 +14,17 @@ export function Hero() {
           <div className="flex flex-col justify-center space-y-4 text-center">
             <div className="space-y-4">
               <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline">
-                The Future of Payments is Here.
+                The New Standard for Digital Finance.
               </h1>
               <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl">
-                Rupa Wallet is revolutionizing digital transactions in Indonesia with speed, security, and simplicity.
+                Rupa Wallet delivers unparalleled speed, ironclad security, and elegant simplicity, empowering your financial life in Indonesia.
               </p>
             </div>
             <div className="w-full max-w-sm mx-auto space-y-2">
                <div className="flex justify-center gap-4">
                 <Button asChild size="lg" className="group">
                     <Link href="#contact">
-                    Get Started
+                    Join Rupa Wallet
                     <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                     </Link>
                 </Button>
@@ -36,11 +36,11 @@ export function Hero() {
              <div className="mt-8 flex justify-center gap-x-8 gap-y-4 flex-wrap">
                 <div className="flex items-center gap-2">
                     <Zap className="w-5 h-5 text-primary" />
-                    <span className="font-medium">Instant Transactions</span>
+                    <span className="font-medium">Lightning-Fast Payments</span>
                 </div>
                 <div className="flex items-center gap-2">
                     <ShieldCheck className="w-5 h-5 text-primary" />
-                    <span className="font-medium">Bank-Grade Security</span>
+                    <span className="font-medium">Ironclad Security</span>
                 </div>
              </div>
           </div>

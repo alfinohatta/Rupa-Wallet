@@ -2,20 +2,20 @@
   "placeholderImages": [
     {
       "id": "service-1",
-      "description": "Image for seamless digital payments service",
-      "imageUrl": "https://images.unsplash.com/photo-1599050751795-6cdaafbc2319?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkaWdpdGFsJTIwcGF5bWVudHxlbnwwfHx8fDE3NjYxMzE5NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "digital payment"
+      "description": "Image for smart payment gateway",
+      "imageUrl": "https://images.unsplash.com/photo-1599050751795-6cdaafbc2319?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYXltZW50JTIwZ2F0ZXdheXxlbnwwfHx8fDE3NjYxMDMyNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "payment gateway"
     },
     {
       "id": "service-2",
-      "description": "Image for secure transactions service",
-      "imageUrl": "https://images.unsplash.com/photo-1758522484646-c8694d1784fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzZWN1cmUlMjB0cmFuc2FjdGlvbnxlbnwwfHx8fDE3NjYxMzE5NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "secure transaction"
+      "description": "Image for unified POS system",
+      "imageUrl": "https://images.unsplash.com/photo-1556740714-a8395b3bf30f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwb2ludCUyMG9mJTIwc2FsZXxlbnwwfHx8fDE3NjYxMzI0ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "point of sale"
     },
     {
       "id": "service-3",
-      "description": "Image for instant transfers service",
-      "imageUrl": "https://picsum.photos/seed/serv3/400/300",
+      "description": "Image for dynamic payout engine",
+      "imageUrl": "https://picsum.photos/seed/serv3/80/80",
       "imageHint": "instant transfer"
     },
     {
@@ -39,19 +39,19 @@
     {
       "id": "testimonial-1",
       "description": "Avatar for a satisfied customer",
-      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjYwODgyNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1531123414780-f74242c2b052?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY2MDg4MjU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "person portrait"
     },
     {
       "id": "testimonial-2",
       "description": "Avatar for a happy user",
-      "imageUrl": "https://images.unsplash.com/photo-1607529378676-a20456ee2f6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBzbWlsaW5nfGVufDB8fHx8MTc2NjA2MDU5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwc21pbGluZ3xlbnwwfHx8fDE3NjYwNjA1OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "person smiling"
     },
     {
       "id": "testimonial-3",
       "description": "Avatar for a tech blogger",
-      "imageUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdHxlbnwwfHx8fDE3NjYwNDQ3NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdHxlbnwwfHx8fDE3NjYwNDQ3NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "professional headshot"
     },
     {
@@ -63,7 +63,7 @@
     {
       "id": "partner-2",
       "description": "Logo of another partner company",
-      "imageUrl": "https://images.unsplash.com/photo-1605898643907-844c2bfc764e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWNoJTIwbG9nb3xlbnwwfHx8fDE3NjYxMzE5NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1662057168154-89300791ad6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0ZWNoJTIwbG9nb3xlbnwwfHx8fDE3NjYxMzE5NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "tech logo"
     },
     {
@@ -75,31 +75,31 @@
     {
       "id": "partner-4",
       "description": "Logo of a financial institution partner",
-      "imageUrl": "https://images.unsplash.com/photo-1639603683079-7398c604497a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmaW5hbmNlJTIwbG9nb3xlbnwwfHx8fDE3NjYwNzA4NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1679317932564-b3fd1cf1ea92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmaW5hbmNlJTIwbG9nb3xlbnwwfHx8fDE3NjYwNzA4NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "finance logo"
     },
     {
       "id": "partner-5",
       "description": "Logo of a retail partner",
-      "imageUrl": "https://images.unsplash.com/photo-1765081598525-626148ec885c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyZXRhaWwlMjBicmFuZHxlbnwwfHx8fDE3NjYxMzE5NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1759683935063-10fa40f93dd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZXRhaWwlMjBicmFuZHxlbnwwfHx8fDE3NjYxMzE5NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "retail brand"
     },
     {
       "id": "event-1",
       "description": "Image for a tech conference",
-      "imageUrl": "https://images.unsplash.com/photo-1700936655679-83f4b37d7d74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0ZWNoJTIwY29uZmVyZW5jZXxlbnwwfHx8fDE3NjYwNTA5ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600320844678-43cebba1cdfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0ZWNoJTIwY29uZmVyZW5jZXxlbnwwfHx8fDE3NjYwNTA5ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "tech conference"
     },
     {
       "id": "event-2",
       "description": "Image for a product launch event",
-      "imageUrl": "https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9kdWN0JTIwbGF1bmNofGVufDB8fHx8MTc2NjEzMTk1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1631237535233-af19ef69f54d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZHVjdCUyMGxhdW5jaHxlbnwwfHx8fDE3NjYxMzE5NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "product launch"
     },
     {
       "id": "about-us",
       "description": "Image representing the Rupa Wallet team and vision",
-      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3NjYwOTk0MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3NjYwOTk0MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "team collaboration"
     },
     {

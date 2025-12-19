@@ -6,9 +6,9 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 
 const collectionItems = [
-  { id: 'service-1', title: 'Payment Gateways', description: 'Integrate Rupa for seamless checkouts.' },
-  { id: 'service-2', title: 'Point of Sale', description: 'Modern solutions for retail businesses.' },
-  { id: 'service-3', title: 'Instant Payouts', description: 'Access your funds in real-time.' },
+  { id: 'service-1', title: 'Smart Payment Gateway', description: 'Unlock seamless online checkouts with our intelligent, multi-channel payment gateway.' },
+  { id: 'service-2', title: 'Unified POS System', description: 'A modern, cloud-based Point of Sale for retail that syncs inventory, sales, and payments.' },
+  { id: 'service-3', title: 'Dynamic Payout Engine', description: 'Automate and accelerate your payouts to vendors, partners, and employees with our powerful engine.' },
 ];
 
 export function Collections() {
@@ -17,16 +17,16 @@ export function Collections() {
       <div className="container px-4 md:px-6">
         <div className="grid items-center gap-12 lg:grid-cols-2">
             <div className="space-y-4">
-                <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Business Solutions</div>
+                <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Rupa for Business</div>
                 <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">
-                Powering Every Transaction
+                  The Complete Commerce Toolkit
                 </h2>
                 <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                From online stores to brick-and-mortar shops, Rupa Wallet provides the tools you need to succeed in the digital age. Our robust platform ensures that every payment is smooth, secure, and swift.
+                  Go beyond simple payments. Rupa Wallet provides an integrated suite of business tools designed to streamline operations, boost sales, and enhance customer experiences. From online storefronts to physical counters, we have you covered.
                 </p>
                 <Button asChild className="group">
                     <Link href="#pricing">
-                        Explore Business Plans
+                        Discover Business Tiers
                         <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                     </Link>
                 </Button>

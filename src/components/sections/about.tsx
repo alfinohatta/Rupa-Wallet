@@ -10,15 +10,15 @@ export function About() {
       <div className="container px-4 md:px-6">
         <div className="grid items-center gap-12 lg:grid-cols-2">
           <div className="space-y-4">
-            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Our Mission</div>
+            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Our Vision</div>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">
-              Empowering Indonesia's Digital Economy
+              Forging a New Era of Digital Finance in Indonesia
             </h2>
             <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              At Rupa Wallet, our mission is to provide accessible, secure, and efficient digital payment solutions for everyone in Indonesia. We believe in the power of technology to bridge gaps, foster financial inclusion, and drive economic growth from small local businesses to large enterprises.
+              Rupa Wallet was born from a simple yet powerful idea: to make digital finance universally accessible across Indonesia's diverse archipelago. We saw the challenges—complex systems, high barriers, and a lack of trust—and envisioned a solution that was intuitive, secure, and built for the Indonesian people.
             </p>
             <p className="max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              We are committed to building a robust ecosystem that not only simplifies transactions but also creates new opportunities for individuals and businesses across the archipelago.
+              Our journey is one of relentless innovation and deep commitment to financial inclusion. We are not just creating a payment app; we are building a digital financial ecosystem that empowers warungs, supports entrepreneurs, and connects communities, one transaction at a time.
             </p>
           </div>
           <div className="flex justify-center">

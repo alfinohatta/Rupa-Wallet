@@ -8,17 +8,17 @@ import Link from 'next/link';
 const events = [
   {
     id: 'event-1',
-    title: 'Fintech Indonesia Summit 2024',
-    date: 'November 12, 2024',
+    title: 'Indonesia Digital NEXT Summit 2024',
+    date: 'November 12-14, 2024',
     location: 'Jakarta Convention Center',
-    description: 'Join us at the largest fintech event in the region where our CEO will be a keynote speaker.'
+    description: 'Rupa Wallet is a proud platinum sponsor. Visit our interactive booth to experience the future of payments and hear our CEO\'s keynote on financial inclusion.'
   },
   {
     id: 'event-2',
-    title: 'Rupa Wallet for SMEs: A Workshop',
+    title: 'SME Digital Transformation Expo',
     date: 'December 5, 2024',
-    location: 'Online Webinar',
-    description: 'Learn how to leverage Rupa Wallet to grow your small or medium enterprise in this free online workshop.'
+    location: 'Online / Virtual Event',
+    description: 'Join our exclusive webinar on "Unlocking Growth: Rupa Wallet for SMEs". We\'ll provide practical strategies and a live Q&A session.'
   }
 ];
 
@@ -27,10 +27,10 @@ export function Events() {
     <section id="events" className="w-full py-12 md:py-24 lg:py-32 bg-card">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Events</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Join Us at Our Next Event</h2>
+          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Community & Events</div>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Connect, Learn, and Grow With Us</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Connect with our team, learn from industry experts, and discover the future of digital payments.
+            We actively participate in and host events that push the boundaries of fintech. Join us to network with industry leaders, gain valuable insights, and be part of the conversation shaping Indonesia's digital future.
           </p>
         </div>
         <div className="mx-auto grid max-w-5xl gap-8 mt-12 sm:grid-cols-1 md:grid-cols-2">
@@ -65,7 +65,7 @@ export function Events() {
                   <CardDescription>{event.description}</CardDescription>
                   <Button asChild variant="link" className="p-0 mt-4 group">
                     <Link href="#">
-                      Learn More <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+                      Register Now <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                     </Link>
                   </Button>
                 </CardContent>

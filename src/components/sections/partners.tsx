@@ -10,7 +10,7 @@ export function Partners() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <h2 className="text-2xl font-bold tracking-tighter sm:text-3xl text-muted-foreground/80">
-            Trusted by Leading Companies in Indonesia
+            Powering Growth for Indonesia's Most Innovative Companies
           </h2>
         </div>
         <div className="mt-10 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-8 gap-y-4 items-center">
@@ -21,7 +21,7 @@ export function Partners() {
                 alt={partner.description}
                 width={160}
                 height={80}
-                className="object-contain"
+                className="object-contain grayscale hover:grayscale-0 transition-all duration-300"
                 data-ai-hint={partner.imageHint}
               />
             </div>

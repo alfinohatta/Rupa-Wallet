@@ -4,33 +4,33 @@ import { Wallet, Shield, Zap, QrCode, Receipt, Globe } from "lucide-react";
 const services = [
   {
     icon: Wallet,
-    title: "Digital Wallet",
-    description: "A secure and easy way to store your money digitally and make payments on the go."
+    title: "Unified Digital Wallet",
+    description: "Consolidate your finances in one secure, elegant app. Store funds, track spending, and manage your money with intuitive tools."
   },
   {
     icon: Shield,
-    title: "Secure Transactions",
-    description: "Multi-layered security protocols to protect your funds and data at all times."
+    title: "Ironclad Security",
+    description: "Your peace of mind is our priority. We use bank-grade encryption, biometric locks, and real-time fraud monitoring."
   },
   {
     icon: Zap,
-    title: "Instant Transfers",
-    description: "Send and receive money instantly from anyone, anywhere in Indonesia."
+    title: "Instantaneous Transfers",
+    description: "Send money to friends, family, or businesses in the blink of an eye. No more waiting, no more hassle."
   },
   {
     icon: QrCode,
-    title: "QR Code Payments",
-    description: "Make cashless payments at millions of merchants with a simple scan."
+    title: "Universal QRIS Payments",
+    description: "From street vendors to high-end boutiques, pay seamlessly anywhere QRIS is accepted with a quick scan."
   },
   {
     icon: Receipt,
-    title: "Bill Payments",
-    description: "Pay for electricity, water, internet, and more, all from within the app."
+    title: "Integrated Bill Payments",
+    description: "Settle your electricity, water, internet, BPJS, and other bills effortlessly within the app. Say goodbye to late fees."
   },
   {
     icon: Globe,
-    title: "Global Remittance",
-    description: "Low-cost and fast international money transfers to support you and your family."
+    title: "Seamless Global Remittance",
+    description: "Receive money from abroad with competitive exchange rates and low fees, directly into your Rupa Wallet."
   }
 ];
 
@@ -39,10 +39,10 @@ export function Services() {
     <section id="services" className="w-full py-12 md:py-24 lg:py-32">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Our Services</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Everything You Need in One Wallet</h2>
+          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Our Features</div>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Your Financial Life, Simplified</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Rupa Wallet offers a comprehensive suite of services designed to make your financial life simpler and more secure.
+            Rupa Wallet is more than just a payment app. It's a comprehensive suite of financial tools crafted to simplify your life and empower your every transaction.
           </p>
         </div>
         <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-2 md:grid-cols-3 lg:gap-12 mt-12">

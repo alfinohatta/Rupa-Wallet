@@ -6,22 +6,22 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 
 const testimonials = [
   {
-    name: "Siti Aisyah",
-    title: "Online Shop Owner",
+    name: "Ibu Siti Aisyah",
+    title: "Owner, Kopi Kenangan Manis",
     avatarId: "testimonial-1",
-    quote: "Rupa Wallet has transformed my business. Receiving payments is now instant and hassle-free, which my customers love. The business dashboard is a game-changer for tracking sales."
+    quote: "Switching to Rupa Business was the best decision for my coffee shop. Payments are instant, and the daily sales reports help me manage my inventory. My customers love the convenience!"
   },
   {
     name: "Budi Santoso",
-    title: "Freelance Developer",
+    title: "Freelance UI/UX Designer",
     avatarId: "testimonial-2",
-    quote: "As a freelancer, getting paid on time is crucial. Rupa Wallet's payment links make it incredibly easy for my clients to pay me. The low fees are a huge bonus too!"
+    quote: "Rupa Wallet has simplified my client billing. I send a payment link, and I get paid instantly. The low transaction fees mean I keep more of what I earn. It's a game-changer for freelancers."
   },
   {
     name: "Dewi Lestari",
-    title: "Student",
+    title: "University Student",
     avatarId: "testimonial-3",
-    quote: "I use Rupa Wallet for everything - from buying coffee to splitting bills with friends. It's so convenient and the app is really user-friendly. I can't imagine my daily life without it."
+    quote: "I use Rupa Wallet for everything—from 'patungan' for lunch with friends to paying for my transport and buying data packages. It's so simple and secure, I don't even carry a physical wallet anymore."
   }
 ];
 
@@ -30,10 +30,10 @@ export function Testimonials() {
     <section id="testimonials" className="w-full py-12 md:py-24 lg:py-32 bg-card">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">What Our Users Say</div>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Trusted by Thousands</h2>
+          <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Voices of Our Community</div>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Why Indonesia Loves Rupa Wallet</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Hear from our satisfied users who have experienced the Rupa Wallet difference.
+            From small business owners to students, our users are at the heart of everything we do. Here's what they have to say about their experience with Rupa Wallet.
           </p>
         </div>
         <div className="mt-12">
