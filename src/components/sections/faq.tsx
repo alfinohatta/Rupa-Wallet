@@ -35,14 +35,14 @@ export function Faq() {
           </p>
         </div>
         <div className="mx-auto max-w-3xl mt-12">
-          <Accordion type="single" collapsible className="w-full">
+          <Accordion type="single" collapsible className="w-full space-y-4">
             {faqs.map((faq, index) => (
-              <AccordionItem key={index} value={`item-${index}`} className="border-b-2 border-border/50">
-                <AccordionTrigger className="text-xl font-semibold text-left hover:no-underline hover:text-primary transition-colors py-6">
+              <AccordionItem key={index} value={`item-${index}`} className="border-2 border-border/50 rounded-lg bg-card/50 px-6">
+                <AccordionTrigger className="text-lg font-semibold text-left hover:no-underline hover:text-primary transition-colors py-6">
                   {faq.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-lg text-muted-foreground pb-6">
-                  {faq.answer}
+                <AccordionContent className="text-base text-muted-foreground pb-6 prose prose-invert max-w-none">
+                  <p>{faq.answer}</p>
                 </AccordionContent>
               </AccordionItem>
             ))}
